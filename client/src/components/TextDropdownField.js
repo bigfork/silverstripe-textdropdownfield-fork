@@ -1,12 +1,12 @@
 import React, { useEffect, useState } from 'react';
 import fieldHolder from 'components/FieldHolder/FieldHolder';
 import {
+  ButtonDropdown,
   DropdownItem,
   DropdownMenu,
   DropdownToggle,
   Input,
   InputGroup,
-  InputGroupButtonDropdown
 } from 'reactstrap';
 
 const TextDropdownField = (props) => {
@@ -56,7 +56,7 @@ const TextDropdownField = (props) => {
           setContent(e.target.value);
         }}
       />
-      <InputGroupButtonDropdown
+      <ButtonDropdown
         name={dropdownField.name}
         addonType="append"
         isOpen={dropdownOpen}
@@ -78,7 +78,7 @@ const TextDropdownField = (props) => {
             />
           ))}
         </DropdownMenu>
-      </InputGroupButtonDropdown>
+      </ButtonDropdown>
     </InputGroup>
   );
 };

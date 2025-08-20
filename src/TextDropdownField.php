@@ -52,9 +52,15 @@ class TextDropdownField extends FieldGroup
     public function getSchemaStateDefaults()
     {
         $state = parent::getSchemaStateDefaults();
+
         $state['textField'] = $this->textField->getSchemaState();
         $state['dropdownField'] = $this->dropdownField->getSchemaState();
 
         return $state;
+    }
+
+    public function getSchemaStateJSON(): string
+    {
+        return json_encode($this->getSchemaState());
     }
 }
